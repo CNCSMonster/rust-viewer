@@ -1,0 +1,6 @@
+/target/
+/worktrees/
+/.rv.log
+/*.bak
+/.*.png
+/.probe*.py
